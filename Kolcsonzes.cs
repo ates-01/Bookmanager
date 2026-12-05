@@ -65,9 +65,27 @@ namespace Bookmanager
                 {
                     index++;
                 }
+
                 if (index < konyvek.Length && db <= konyvek[index].darabszam && db > 0 && kolcsonzesiDatum > jelenlegiDatum)
                 {
                     Console.Clear();
+
+                    StreamWriter mentes = new StreamWriter("mentettek.txt");
+                    StreamWriter levonas = new StreamWriter("keszlet.txt");
+
+                    for (int i = 0; i < konyvek.Length; i++)
+                    {
+                        if (konyvek[i].azonosito == konyvek[index].azonosito)
+                        {
+                            konyvek[index].darabszam--;
+
+                            levonas.WriteLine($"{konyvek[i].azonosito}, {konyvek[i].cim}, {konyvek[i].darabszam}");
+                        }
+                        else
+                        {
+                            levonas.WriteLine($"{konyvek[i].azonosito}, {konyvek[i].cim}, {konyvek[i].darabszam}");
+                        }
+                    }
 
                     felhasznalok.nev = nev;
                     felhasznalok.cim = konyvek[index].cim;
@@ -76,11 +94,8 @@ namespace Bookmanager
 
                     betoltottek.Add(felhasznalok);
 
-                    Console.WriteLine($"Sikeresen kikölcsönöztél a(z) {konyvek[index].cim} című könyvből {felhasznalok.darabszam} darabot {felhasznalok.lejaratiDatum.Day} napra!\n");
-
+                    Console.WriteLine($"Sikeresen kikölcsönöztél a(z) {konyvek[index].cim} című könyvből {felhasznalok.darabszam} darabot {felhasznalok.lejaratiDatum.Day - jelenlegiDatum.Day} napra!\n");
                     Console.Write("A tranzakció naplózása megtörtént, nyomj meg egy billentyűt a kilépéshez.");
-
-                    StreamWriter mentes = new StreamWriter("mentettek.txt");
 
                     foreach (Felhasznalo betoltott in betoltottek)
                     {
@@ -88,6 +103,7 @@ namespace Bookmanager
                     }
 
                     mentes.Close();
+                    levonas.Close();
 
                     kilepes = true;
 

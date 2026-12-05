@@ -48,6 +48,8 @@
             {
                 string[] mentettek = File.ReadAllLines("mentettek.txt");
 
+                betoltottek.Clear();
+
                 for (int i = 0; i < mentettek.Length; i++)
                 {
                     felhasznalok.nev = mentettek[i].Split(", ")[0];
@@ -60,7 +62,9 @@
             }
             catch (IOException)
             {
-                Console.WriteLine(">>> Még nem kölcsönzötél ki könyvet. A legelső kölcsönzés után tudod lekérni az adatokat.\n");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("Még nem kölcsönzötél ki könyvet. A legelső kölcsönzés után tudod lekérni az adatokat.\n");
+                Console.ForegroundColor = ConsoleColor.White;
             }
         }
     }

@@ -37,11 +37,11 @@ namespace Bookmanager
             {
                 if (konyv.darabszam == 0)
                 {
-                    Console.WriteLine($"{konyv.azonosito}. {konyv.cim} - {konyv.darabszam}");
+                    Console.WriteLine($"{konyv.azonosito}, {konyv.cim} - {konyv.darabszam}");
                 }
                 else
                 {
-                    Console.WriteLine($"{konyv.azonosito}. {konyv.cim} - {konyv.darabszam}");
+                    Console.WriteLine($"{konyv.azonosito}, {konyv.cim} - {konyv.darabszam}");
                 }
             }
 
@@ -50,14 +50,21 @@ namespace Bookmanager
 
         public void Lekeres(List<Felhasznalo> betolottek)
         {
-            Console.WriteLine("A kikölcsönzött könyvek listája:\n");
-
-            foreach (Felhasznalo kolcsonzott in betolottek)
+            if (betolottek.Count > 0)
             {
-                Console.WriteLine($">>> {kolcsonzott.cim}");
-            }
+                Console.WriteLine("A kikölcsönzött könyvek listája (cím, darabszám, kölcsönzés határideje):\n");
 
-            Console.WriteLine();
+                foreach (Felhasznalo kolcsonzott in betolottek)
+                {
+                    Console.WriteLine($">>> {kolcsonzott.cim}, {kolcsonzott.darabszam} - {kolcsonzott.lejaratiDatum}");
+                }
+
+                Console.WriteLine();
+            }
+            else
+            {
+                return;
+            }
         }
     }
 }
