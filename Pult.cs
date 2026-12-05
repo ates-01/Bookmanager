@@ -5,7 +5,6 @@ namespace Bookmanager
     internal class Pult
     {
         public string valasz;
-
         private string[] lehetosegek = ["könyvlista", "kölcsönzés", "lekérés", "visszaadás", "kilépés"];
 
         public string Menu()
@@ -24,9 +23,7 @@ namespace Bookmanager
 
             foreach (string lehetoseg in lehetosegek)
             {
-                Console.ForegroundColor = ConsoleColor.Yellow;
                 Console.WriteLine($">>> {lehetoseg}");
-                Console.ForegroundColor = ConsoleColor.White;
             }
 
             Console.WriteLine();
@@ -40,14 +37,24 @@ namespace Bookmanager
             {
                 if (konyv.darabszam == 0)
                 {
-                    Console.ForegroundColor = ConsoleColor.Yellow;
                     Console.WriteLine($"{konyv.azonosito}. {konyv.cim} - {konyv.darabszam}");
-                    Console.ForegroundColor = ConsoleColor.White;
                 }
                 else
                 {
                     Console.WriteLine($"{konyv.azonosito}. {konyv.cim} - {konyv.darabszam}");
                 }
+            }
+
+            Console.WriteLine();
+        }
+
+        public void Lekeres(List<Felhasznalo> betolottek)
+        {
+            Console.WriteLine("A kikölcsönzött könyvek listája:\n");
+
+            foreach (Felhasznalo kolcsonzott in betolottek)
+            {
+                Console.WriteLine($">>> {kolcsonzott.cim}");
             }
 
             Console.WriteLine();

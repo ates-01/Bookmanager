@@ -15,6 +15,8 @@ namespace Bookmanager
             Konyv[] konyvek = new Konyv[keszlet.Length];
             Felhasznalo felhasznalok = new Felhasznalo();
 
+            List<Felhasznalo> betoltottek = new List<Felhasznalo>();
+
             Betoltes inditas = new Betoltes();
             Pult menu = new Pult();
             Kolcsonzes kolcsonzo = new Kolcsonzes();
@@ -44,26 +46,34 @@ namespace Bookmanager
                     case "kölcsönzés":
                         Console.Clear();
 
-                        kolcsonzo.Kolcsonzo(konyvek, felhasznalok);
+                        kolcsonzo.Kolcsonzo(konyvek, felhasznalok, betoltottek);
+
+                        break;
+
+                    case "lekérés":
+                        Console.Clear();
+
+                        inditas.Mentettek(betoltottek, felhasznalok);
+                        menu.Lekeres(betoltottek);
 
                         break;
 
                     case "kilépés":
-                        Console.Clear();
+                            Console.Clear();
 
-                        Console.Write("Nyomj meg egy billentyűt a kilépéshez.");
+                            Console.Write("Nyomj meg egy billentyűt a kilépéshez.");
 
-                        break;
+                            break;
 
-                    default:
-                        Console.Clear();
+                        default:
+                            Console.Clear();
 
-                        Console.ForegroundColor = ConsoleColor.Red;
-                        Console.WriteLine("Nem megfelelő parancsot adtál meg!\n");
-                        Console.ForegroundColor = ConsoleColor.White;
+                            Console.ForegroundColor = ConsoleColor.Red;
+                            Console.WriteLine("Nem megfelelő parancsot adtál meg!\n");
+                            Console.ForegroundColor = ConsoleColor.White;
 
-                        break;
-                }
+                            break;
+                        }
             } while (menu.valasz != "kilépés");
 
             Console.ReadKey();

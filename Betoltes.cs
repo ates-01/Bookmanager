@@ -41,5 +41,27 @@
                 Console.Write("Nyomjon meg egy billentyűt a kilépéshez.");
             }
         }
+
+        public void Mentettek(List<Felhasznalo> betoltottek, Felhasznalo felhasznalok)
+        {
+            try
+            {
+                string[] mentettek = File.ReadAllLines("mentettek.txt");
+
+                for (int i = 0; i < mentettek.Length; i++)
+                {
+                    felhasznalok.nev = mentettek[i].Split(", ")[0];
+                    felhasznalok.cim = mentettek[i].Split(", ")[1];
+                    felhasznalok.darabszam = Convert.ToInt16(mentettek[i].Split(", ")[2]);
+                    felhasznalok.lejaratiDatum = Convert.ToDateTime(mentettek[i].Split(", ")[3]);
+
+                    betoltottek.Add(felhasznalok);
+                }
+            }
+            catch (IOException)
+            {
+                Console.WriteLine(">>> Még nem kölcsönzötél ki könyvet. A legelső kölcsönzés után tudod lekérni az adatokat.\n");
+            }
+        }
     }
 }

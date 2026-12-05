@@ -16,20 +16,20 @@ namespace Bookmanager
         public string id;
         public string nev;
         public int db;
-        public DateTime kolcsonzesiDatum;
+        public DateTime kolcsonzesiDatum = DateTime.Now;
         public bool kilepes = false;
 
         Pult menu = new Pult();
+        Betoltes ellenorzes = new Betoltes();
 
-        public void Kolcsonzo(Konyv[] konyvek, Felhasznalo felhasznalok)
+        public void Kolcsonzo(Konyv[] konyvek, Felhasznalo felhasznalok, List<Felhasznalo> betoltottek)
         {
             do
             {
                 menu.Konyvlista(konyvek);
+                ellenorzes.Mentettek(betoltottek, felhasznalok);
 
                 DateTime jelenlegiDatum = DateTime.Now;
-
-                List<Felhasznalo> betoltottek = new List<Felhasznalo>();
 
                 Console.WriteLine("Beléptél a könyvkölcsönző módba. Válaszd ki a kölcsönözni kívánt könyvet (azonosító, saját név, darabszám, kölcsönzés határideje)!\n\nPélda bemenetre: K-1, Gipsz Jakab, 1, 2020.01.01.\n");
 
@@ -47,7 +47,6 @@ namespace Bookmanager
 
                     db = darabszam;
                     kolcsonzesiDatum = datum;
-
                 }
                 catch (IndexOutOfRangeException)
                 {
@@ -75,15 +74,18 @@ namespace Bookmanager
                     felhasznalok.darabszam = db;
                     felhasznalok.lejaratiDatum = kolcsonzesiDatum;
 
-                    Console.ForegroundColor = ConsoleColor.Yellow;
+                    betoltottek.Add(felhasznalok);
+
                     Console.WriteLine($"Sikeresen kikölcsönöztél a(z) {konyvek[index].cim} című könyvből {felhasznalok.darabszam} darabot {felhasznalok.lejaratiDatum.Day} napra!\n");
-                    Console.ForegroundColor = ConsoleColor.White;
 
                     Console.Write("A tranzakció naplózása megtörtént, nyomj meg egy billentyűt a kilépéshez.");
 
                     StreamWriter mentes = new StreamWriter("mentettek.txt");
 
-                    mentes.WriteLine($"{felhasznalok.nev}, {felhasznalok.cim}, {felhasznalok.darabszam}, {felhasznalok.lejaratiDatum}");
+                    foreach (Felhasznalo betoltott in betoltottek)
+                    {
+                        mentes.WriteLine($"{betoltott.nev}, {betoltott.cim}, {betoltott.darabszam}, {betoltott.lejaratiDatum}");
+                    }
 
                     mentes.Close();
 
