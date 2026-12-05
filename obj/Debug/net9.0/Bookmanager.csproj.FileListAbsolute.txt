@@ -1,0 +1,75 @@
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\bin\Debug\net9.0\Bookmanager.exe
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\bin\Debug\net9.0\Bookmanager.deps.json
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\bin\Debug\net9.0\Bookmanager.runtimeconfig.json
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\bin\Debug\net9.0\Bookmanager.dll
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\bin\Debug\net9.0\Bookmanager.pdb
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\Bookmanager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\Bookmanager.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\Bookmanager.dll
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\refint\Bookmanager.dll
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\Bookmanager.pdb
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\Bookmanager.genruntimeconfig.cache
+C:\Users\Dell\OneDrive\Asztali gép\aalkf tuske 12.b\Bookmanager\Bookmanager\obj\Debug\net9.0\ref\Bookmanager.dll
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.exe
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.deps.json
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.runtimeconfig.json
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.dll
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.pdb
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfoInputs.cache
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfo.cs
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.csproj.CoreCompileInputs.cache
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.sourcelink.json
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.dll
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\refint\Bookmanager.dll
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.pdb
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.genruntimeconfig.cache
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\ref\Bookmanager.dll
+C:\Users\nagel\Desktop\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmana.81285CC4.Up2Date
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\bin\Debug\net9.0\Bookmanager.exe
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\bin\Debug\net9.0\Bookmanager.deps.json
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\bin\Debug\net9.0\Bookmanager.runtimeconfig.json
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\bin\Debug\net9.0\Bookmanager.dll
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\bin\Debug\net9.0\Bookmanager.pdb
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\Bookmanager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfo.cs
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\Bookmanager.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\Bookmanager.sourcelink.json
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\Bookmanager.dll
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\refint\Bookmanager.dll
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\Bookmanager.pdb
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\Bookmanager.genruntimeconfig.cache
+C:\Users\User\Documents\Nágel Attila 12.B\Bookmanager\obj\Debug\net9.0\ref\Bookmanager.dll
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.exe
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.deps.json
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.runtimeconfig.json
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.dll
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\bin\Debug\net9.0\Bookmanager.pdb
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.sourcelink.json
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.dll
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\refint\Bookmanager.dll
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.pdb
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\Bookmanager.genruntimeconfig.cache
+C:\Users\Dell\OneDrive\Asztali gép\GitHub Repos\Bookmanager\obj\Debug\net9.0\ref\Bookmanager.dll
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\bin\Debug\net9.0\Bookmanager.exe
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\bin\Debug\net9.0\Bookmanager.deps.json
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\bin\Debug\net9.0\Bookmanager.runtimeconfig.json
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\bin\Debug\net9.0\Bookmanager.dll
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\bin\Debug\net9.0\Bookmanager.pdb
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\Bookmanager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\Bookmanager.AssemblyInfo.cs
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\Bookmanager.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\Bookmanager.sourcelink.json
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\Bookmanager.dll
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\refint\Bookmanager.dll
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\Bookmanager.pdb
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\Bookmanager.genruntimeconfig.cache
+C:\Users\User\Documents\Nágel Attila 12.B\ates-01\Bookmanager\obj\Debug\net9.0\ref\Bookmanager.dll

@@ -1,0 +1,50 @@
+K-1, A Pál utcai fiúk, 5
+K-2, Egri csillagok, 10
+K-3, A kis herceg, 3
+K-4, Harry Potter és a bölcsek köve, 0
+K-5, A Gyűrűk Ura, 1
+K-6, Büszkeség és balítélet, 2
+K-7, 1984, 4
+K-8, A nagy Gatsby, 0
+K-9, A Mester és Margarita, 11
+K-10, Abigél, 12
+K-11, Az ajtó, 2
+K-12, Tüskevár, 1
+K-13, Vuk, 6
+K-14, Légy jó mindhalálig, 15
+K-15, Az arany ember, 10
+K-16, A kőszívű ember fiai, 0
+K-17, A három testőr, 0
+K-18, Monte Cristo grófja, 16
+K-19, A nyomorultak, 8
+K-20, A vörös és a fekete, 7
+K-21, A Da Vinci-kód, 1
+K-22, Angyalok és démonok, 5
+K-23, A lány a vonaton, 11
+K-24, Holtodiglan, 13
+K-25, A szolgálólány meséje, 0
+K-26, A marsi, 1
+K-27, Dűne, 2
+K-28, Az éhezők viadala, 9
+K-29, Twilight, 18
+K-30, A hobbit, 3
+K-31, A tetovált lány, 14
+K-32, A skarlát betű, 10
+K-33, Zabhegyező, 10
+K-34, Virágot Algernonnak, 0
+K-35, A legyek ura, 7
+K-36, Száll a kakukk fészkére, 3
+K-37, A rózsa neve, 4
+K-38, A 22-es csapdája, 15
+K-39, A tolvajok hercege, 5
+K-40, A könyvtolvaj, 0
+K-41, Szent Johanna gimi, 0
+K-42, Bexi-sorozat, 1
+K-43, Párválasztó, 2
+K-44, Csillagainkban a hiba, 6
+K-45, Papírvárosok, 8
+K-46, Ahol a folyami rákok énekelnek, 11
+K-47, Normális emberek, 16
+K-48, Ahol a szivárvány véget ér, 10
+K-49, A bölcs ember félelme, 7
+K-50, A tűz és jég dala, 0
