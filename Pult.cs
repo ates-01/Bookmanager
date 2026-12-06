@@ -9,7 +9,7 @@ namespace Bookmanager
 
         public string Menu()
         {
-            Console.WriteLine("Üdvözöl a Bookmanager, a te elsőszámú könyvkölcsönző felületed! Boltunkban az összes könyv alap kölcsönzési ára 1.000 Ft, a késedelmi díj naponta plusz 100 Ft-tal kerül elszámolásra.\n\nKezdésnek használd a 'segítség' kulcsszót az elérhető parancsok lekéréséhez.\n");
+            Console.WriteLine("Üdvözöl a Bookmanager, a te elsőszámú könyvkölcsönző felületed! Boltunkban az összes könyv alap kölcsönzési ára 1000 Ft, a késedelmi díj naponta plusz 100 Ft-tal kerül elszámolásra.\n\nKezdésnek használd a 'segítség' kulcsszót az elérhető parancsok lekéréséhez.\n");
 
             Console.Write(">>> ");
             valasz = Console.ReadLine();
@@ -35,28 +35,21 @@ namespace Bookmanager
 
             foreach (Konyv konyv in konyvek)
             {
-                if (konyv.darabszam == 0)
-                {
-                    Console.WriteLine($"{konyv.azonosito}, {konyv.cim} - {konyv.darabszam}");
-                }
-                else
-                {
-                    Console.WriteLine($"{konyv.azonosito}, {konyv.cim} - {konyv.darabszam}");
-                }
+                Console.WriteLine($"{konyv.azonosito}, {konyv.cim}, {konyv.darabszam}");
             }
 
             Console.WriteLine();
         }
 
-        public void Lekeres(List<Felhasznalo> betolottek)
+        public void Lekeres(List<Felhasznalo> betoltottek)
         {
-            if (betolottek.Count > 0)
+            if (betoltottek.Count > 0)
             {
                 Console.WriteLine("A kikölcsönzött könyvek listája (cím, darabszám, kölcsönzés határideje):\n");
 
-                foreach (Felhasznalo kolcsonzott in betolottek)
+                foreach (Felhasznalo kolcsonzott in betoltottek)
                 {
-                    Console.WriteLine($">>> {kolcsonzott.cim}, {kolcsonzott.darabszam} - {kolcsonzott.lejaratiDatum}");
+                    Console.WriteLine($">>> {kolcsonzott.cim}, {kolcsonzott.darabszam}, {kolcsonzott.lejaratiDatum}");
                 }
 
                 Console.WriteLine();

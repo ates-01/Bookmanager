@@ -57,8 +57,6 @@ namespace Bookmanager
                     Console.ForegroundColor = ConsoleColor.White;
                 }
 
-                string ideiglenes = "";
-
                 int index = 0;
 
                 while (index < konyvek.Length && id.ToLower() != konyvek[index].azonosito.ToLower())

@@ -66,6 +66,13 @@
                 Console.WriteLine("Még nem kölcsönzötél ki könyvet. A legelső kölcsönzés után tudod lekérni az adatokat.\n");
                 Console.ForegroundColor = ConsoleColor.White;
             }
+
+            if (betoltottek.Count == 0)
+            {
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("Még nem kölcsönzötél ki könyvet. A legelső kölcsönzés után tudod lekérni az adatokat.\n");
+                Console.ForegroundColor = ConsoleColor.White;
+            }
         }
     }
 }

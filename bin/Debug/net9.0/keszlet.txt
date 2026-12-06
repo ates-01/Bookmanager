@@ -1,5 +1,5 @@
-K-1, A Pál utcai fiúk, 5
-K-2, Egri csillagok, 10
+K-1, A Pál utcai fiúk, 1
+K-2, Egri csillagok, 9
 K-3, A kis herceg, 3
 K-4, Harry Potter és a bölcsek köve, 0
 K-5, A Gyűrűk Ura, 1

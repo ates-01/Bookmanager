@@ -20,6 +20,7 @@ namespace Bookmanager
             Betoltes inditas = new Betoltes();
             Pult menu = new Pult();
             Kolcsonzes kolcsonzo = new Kolcsonzes();
+            Dijszamolo szamolo = new Dijszamolo();
 
             inditas.Inditopult(keszlet, konyvek);
 
@@ -55,6 +56,14 @@ namespace Bookmanager
 
                         inditas.Mentettek(betoltottek, felhasznalok);
                         menu.Lekeres(betoltottek);
+
+                        break;
+
+                    case "visszaadás":
+                        Console.Clear();
+
+                        inditas.Mentettek(betoltottek, felhasznalok);
+                        szamolo.Szamolas(betoltottek);
 
                         break;
 
