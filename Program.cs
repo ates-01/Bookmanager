@@ -68,21 +68,21 @@ namespace Bookmanager
                         break;
 
                     case "kilépés":
-                            Console.Clear();
+                        Console.Clear();
 
-                            Console.Write("Nyomj meg egy billentyűt a kilépéshez.");
+                        Console.Write("Nyomj meg egy billentyűt a kilépéshez.");
 
-                            break;
+                        break;
 
-                        default:
-                            Console.Clear();
+                    default:
+                        Console.Clear();
 
-                            Console.ForegroundColor = ConsoleColor.Red;
-                            Console.WriteLine("Nem megfelelő parancsot adtál meg!\n");
-                            Console.ForegroundColor = ConsoleColor.White;
+                        Console.ForegroundColor = ConsoleColor.Red;
+                        Console.WriteLine("Nem megfelelő parancsot adtál meg!\n");
+                        Console.ForegroundColor = ConsoleColor.White;
 
-                            break;
-                        }
+                        break;
+                }
             } while (menu.valasz != "kilépés");
 
             Console.ReadKey();
