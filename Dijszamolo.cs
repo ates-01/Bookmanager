@@ -17,7 +17,7 @@
                 {
                     int index = 0;
 
-                    DateTime jelenlegiDatum = new DateTime(2027, 1, 1);
+                    DateTime jelenlegiDatum = DateTime.Now;
 
                     Console.WriteLine("Add meg a kikölcsönzött könyved adatait a visszaadáshoz (saját név, cím, darabszám)!\n\nPélda bemenetre: Gipsz Jakab, A Pál utcai fiúk, 1\n");
 
