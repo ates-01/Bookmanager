@@ -75,7 +75,7 @@ namespace Bookmanager
                     {
                         if (konyvek[i].azonosito == konyvek[index].azonosito)
                         {
-                            konyvek[index].darabszam--;
+                            konyvek[index].darabszam -= db;
 
                             levonas.WriteLine($"{konyvek[i].azonosito}, {konyvek[i].cim}, {konyvek[i].darabszam}");
                         }
