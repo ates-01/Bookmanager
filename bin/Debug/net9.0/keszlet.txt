@@ -46,5 +46,5 @@ K-45, Papírvárosok, 8
 K-46, Ahol a folyami rákok énekelnek, 11
 K-47, Normális emberek, 16
 K-48, Ahol a szivárvány véget ér, 10
-K-49, A bölcs ember félelme, 7
+K-49, A bölcs ember félelme, 6
 K-50, A tűz és jég dala, 0
