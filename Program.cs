@@ -63,7 +63,7 @@ namespace Bookmanager
                         Console.Clear();
 
                         inditas.Mentettek(betoltottek, felhasznalok);
-                        szamolo.Szamolas(betoltottek);
+                        szamolo.Szamolas(betoltottek, konyvek);
 
                         break;
 

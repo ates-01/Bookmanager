@@ -1,4 +1,6 @@
-﻿namespace Bookmanager
+﻿using static Bookmanager.Betoltes;
+
+namespace Bookmanager
 {
     internal class Dijszamolo
     {
@@ -9,7 +11,7 @@
         public int kesedelem = 100;
         public bool kilepes = false;
 
-        public void Szamolas(List<Felhasznalo> betoltottek)
+        public void Szamolas(List<Felhasznalo> betoltottek, Konyv[] konyvek)
         {
             do
             {
@@ -53,19 +55,34 @@
                         Console.Clear();
 
                         StreamWriter mentes = new StreamWriter("mentettek.txt");
+                        StreamWriter hozzaadas = new StreamWriter("keszlet.txt");
+
+                        for (int i = 0; i < konyvek.Length; i++)
+                        {
+                            if (konyvek[i].azonosito == konyvek[index].azonosito)
+                            {
+                                konyvek[index].darabszam += db;
+
+                                hozzaadas.WriteLine($"{konyvek[i].azonosito}, {konyvek[i].cim}, {konyvek[i].darabszam}");
+                            }
+                            else
+                            {
+                                hozzaadas.WriteLine($"{konyvek[i].azonosito}, {konyvek[i].cim}, {konyvek[i].darabszam}");
+                            }
+                        }
 
                         int ev = betoltottek[index].lejaratiDatum.Year;
                         int honap = betoltottek[index].lejaratiDatum.Month;
                         int nap = betoltottek[index].lejaratiDatum.Day;
 
-                        if (jelenlegiDatum.Year < ev && jelenlegiDatum.Month < honap && jelenlegiDatum.Day < nap)
+                        if (jelenlegiDatum.Year < ev || jelenlegiDatum.Month < honap || jelenlegiDatum.Day < nap)
                         {
                             Console.WriteLine("A késedelmi díjad 0 Ft.\n");
                             Console.Write("A kikölcsönzött könyv(ek) visszaadása megtörtént, nyomj meg egy billentyűt a kilépéshez.");
                         }
                         else
                         {
-                            int szorzo = nap - jelenlegiDatum.Day;
+                            int szorzo = jelenlegiDatum.Day - nap;
 
                             kesedelem *= szorzo;
 
@@ -81,6 +98,7 @@
                         }
 
                         mentes.Close();
+                        hozzaadas.Close();
 
                         kilepes = true;
 

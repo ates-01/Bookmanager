@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Bookmanager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b590acb4841ca78ef5b91ba5985267e37556068a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+594b16445b2f4caba998b9729a04f367523d3aa5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Bookmanager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Bookmanager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
