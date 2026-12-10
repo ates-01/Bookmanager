@@ -1,0 +1,7 @@
+Bookmanager - projektösszegzés
+
+Csapattagok: Nágel Attila, Kulcsár Milán
+
+Attila véleménye: szerintem jól tudtunk összedolgozni, én pedig többet vállaltam, mint kellett volna (a teljes C#-kód megírását). Ez többek között Milán betegsége miatt is volt így, mivel a forráskód negy részét már ezidő alatt megírtam. A következő projektben a következő dolgokban szeretnék vele változtatni: ő is írna - abban az esetben, ha egy ugyanilyen OOP feladatot kell megvalósítanunk - legalább egy osztályt. Természetesen, ha valamit nem ért, akkor abban segítenék neki, hisz ez a téma még mindkettőnknek új volt. Emellett, vállalnék az ő javára részesedést a dokumentáció elkészítéséből, kiegészítéséből, javításából. Tanárnőre bízzuk, hogy részenként (külön én és külön Milán) vagy egyben osztályozza a munkánkat.
+
+U.i.: A projekt működésével kapcsolatban meg voltam elégedve, viszont legközelebb a UI-megvalósításokat Milánra bízom, mivel neki volt számos jó és kreatív ötlete.
